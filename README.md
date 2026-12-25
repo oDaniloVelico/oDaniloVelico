@@ -4,6 +4,8 @@ Sou desenvolvedor web em São Paulo. Desenho, programo e mantenho sites.
 
 Hoje cuido dos sites do SindPetshop-SP, do desenho à manutenção. Antes, na Yaslip Teleinformática, criei layouts e interfaces em projetos com PHP e JavaScript.
 
+Meu portfólio: [danilovelico.dev](https://danilovelico.dev)
+
 ## Projetos no ar
 
 - **[SindPetshop-SP](https://sindpetshop.org.br)**: site institucional com mais de 20 páginas e modelos de página. Fiz sozinho, do layout ao código, em C#, ASP.NET MVC 5, Razor e JavaScript.
